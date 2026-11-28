@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "0.6.11",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.11/MobileIPTV-v0.6.11.apk",
-  "apkSha256": "c2a9498fe45b5f68109839f692acd28ede4680eaefcf9e1e9843028c878f6893",
-  "changelog": "Plex sends now say which address they used, and the work behind tonight's television update.\n\nWHAT CHANGED\n\n- When you send a Plex film or episode to the TV, the app's log now names which address it chose and why, which helps when a Plex server is only reachable from outside your home.\n- Captions sent to the TV no longer show formatting codes such as {\\an8} (with PerchTV 0.1.38).\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.10: the User-agent setting for each source, and the TV button handing the stream to the TV.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.11"
+  "versionCode": 82,
+  "versionName": "0.6.12",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.12/MobileIPTV-v0.6.12.apk",
+  "apkSha256": "d63b9adc15d369e2a85b6971ef3539813f4c8d430bda21dc54b1916087622220",
+  "changelog": "Up next: a series episode sent to the TV now carries the episode after it, so the TV can play on by itself.\n\nWHAT CHANGED\n\n- When you send a series episode to the TV, the app sends the next one with it. When the episode ends, PerchTV 0.1.39 shows Up next for 15 seconds and then plays it, even with the phone asleep, and the app sends the one after. Plex episodes do not carry the next one yet.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.11: Plex sends that say which address they used, and captions without formatting codes.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.12"
 }
