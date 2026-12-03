@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "0.6.13",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.13/MobileIPTV-v0.6.13.apk",
-  "apkSha256": "fc3d8e5d29b87661b1930f6fe4977de2d7cb621e5dd2467fc66cb7e04d840d70",
-  "changelog": "Up next plays through the whole series: the app sends the rest of a series to the TV, so it keeps playing episodes with the phone asleep.\n\nWHAT CHANGED\n\n- When you send a series episode to the TV, the app sends the rest of the series with it, up to 100 episodes at a time. PerchTV 0.1.41 plays through them by itself and asks the phone for more only when it runs out, so the phone can sleep. With PerchTV 0.1.39 the TV still moves on one episode at a time. Plex episodes do not carry the next one yet.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.12: Up next on the TV, Plex sends that say which address they used, and captions without formatting codes.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.13"
+  "versionCode": 84,
+  "versionName": "0.6.14",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.14/MobileIPTV-v0.6.14.apk",
+  "apkSha256": "6d51899513688b9a26a7a4776bafcca635db9800f754c0b39592cc1b63ebc13a",
+  "changelog": "Sending to a TV can now open PerchTV when it is closed, and a stream the provider refuses gets more tries.\n\nWHAT CHANGED\n\n- When PerchTV is closed on a Samsung TV, sending to it opens PerchTV and plays, when the phone is on the TV's Wi-Fi. When that does not work, the app says why: PerchTV is not open, the TV cannot be reached, it did not answer, or, on an Onn, \"Display over other apps\" needs turning on. Needs PerchTV 0.1.42.\n- Each send gives the TV a short list of fallback user agents; when the provider refuses the stream, PerchTV 0.1.42 tries them in turn.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.13: the rest of a series sent with each episode, so the TV plays on with the phone asleep.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.14"
 }
