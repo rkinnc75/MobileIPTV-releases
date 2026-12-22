@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "0.6.17",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.17/MobileIPTV-v0.6.17.apk",
-  "apkSha256": "e71a6be4d6d63b06c354070e24ade0b2d6c5dff2165e095d99554970168c9280",
-  "changelog": "You can turn off the last channel showing at launch, and when a TV cannot play a format, the app says so.\n\nWHAT CHANGED\n\n- Settings, Playback: \"Show last channel at launch\" is a new switch. Turn it off and the app opens without the last channel in the bar at the bottom. It is on unless you change it.\n- Sending to a TV: when the TV receives a film or channel but cannot play its format, the app says it is most likely the format and that sending it again will not help. Before, it blamed the connection and said to try again.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.16: the name field remembers your TV, and stopping a recording right after it starts does not count as a failure.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.17"
+  "versionCode": 88,
+  "versionName": "0.6.18",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.18/MobileIPTV-v0.6.18.apk",
+  "apkSha256": "9bfeca926890a47ace8dd6028fdd4f92a3b8e3158ccf2b305fffd78cd5539cd9",
+  "changelog": "Record from the guide, the player or a long press, and keep your favorites and history in a backup.\n\nWHAT CHANGED\n\n- Recordings: a new screen under More lists what is recording, scheduled and recorded. Start a recording from the guide, a channel's long press or the player. A recording reconnects after a dropped connection. Channels sent as a playlist (HLS or DASH) cannot be recorded yet, and the app says so.\n- Backups now carry favorites, watch history, guide choices and channel checks. A restore adds to what is on the phone and does not replace it.\n- Privacy: a backup made without passwords could hold a private playlist link, if you had paused a title from that playlist. New backups leave it out. If you shared an older backup, or used \"Send log and backup\", treat that link as shared.\n- Settings has a Third-party metadata group: TVmaze, the TMDB key and a new OMDb key. The app says when TMDB refuses a key, and tries a new key at once.\n- Channel schedule: opens at the current program, and past programs show their day.\n- Refreshing a series keeps your favorite and watched episodes.\n- Sending to a TV: a TV gets back the name you gave it, even after you unpair it. This needs PerchTV 0.1.47.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.17: the switch for the last channel at launch, and the clear message when a TV cannot play a format.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.18"
 }
