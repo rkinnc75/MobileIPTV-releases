@@ -1,8 +1,8 @@
 {
-  "versionCode": 91,
-  "versionName": "0.6.21",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.21/MobileIPTV-v0.6.21.apk",
-  "apkSha256": "2661014fd992ee0cdf381cfad4d0b74c4f502e4e313a5cf488faef8d28a0576a",
-  "changelog": "Searching for a channel in HD or 4K now works, and long channel names are shown whole.\n\nWHAT CHANGED\n\n- Search: a quality you type now counts. NFL NETWORK HD shows the HD ones; before, HD was ignored. The same goes for FHD, UHD, 4K, Plus and the like, in any search longer than three characters. When nobody has the channel in that quality, you see it in the ones there are.\n- Channel lists: a long channel name is no longer cut off. It takes as many lines as it needs, in Live TV, Favorites, a category and search.\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.20: your sources, favorites, history, recordings and paired TVs.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.21"
+  "versionCode": 92,
+  "versionName": "0.6.22",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.22/MobileIPTV-v0.6.22.apk",
+  "apkSha256": "dd0c9be5e5c775f6d3b0e07939c7f492cf43080a6dd77c3c627b62cb9594a785",
+  "changelog": "Channels from a Roost server come back sooner when they freeze, and a channel that drops while you pause it comes back live.\n\nWHAT CHANGED\n\n- Roost servers at home: when a channel's picture freezes, MobileIPTV tells the server, and the server moves to the channel's next source. This needs Roost build 77 or later. Other servers are not asked anything.\n- Live TV: if the connection drops while a channel is paused, nothing is opened until you press Play, and then the channel plays live. Before, it could play on well behind live.\n- Live TV with the rewind buffer: if the connection drops, what was kept plays to its end, and then the channel opens again. If you rewind while it is paused, Play goes on from there.\n- Headphones: if you unplug them, or pause from the notification, while a channel or film is reconnecting, it stays paused. Before, it could start playing again by itself.\n- Multi-view: a channel that drops while it is paused says so, and a tap opens it. Before, it could stay on \"Loading\u2026\".\n\nWHAT STAYS THE SAME\n\n- Everything from 0.6.21: your sources, favorites, history, recordings and paired TVs.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.22"
 }
