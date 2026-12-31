@@ -1,8 +1,8 @@
 {
-  "versionCode": 95,
-  "versionName": "0.6.25",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.25/MobileIPTV-v0.6.25.apk",
-  "apkSha256": "5d94550a65a117738a690273832465abdf1ffef57310344b75c47bda91d6b5a5",
-  "changelog": "Channels start faster, live TV gets a sleep timer and Start over, and a film you own twice continues where you stopped.\n\nWHAT CHANGED\n\n- Channels and films start sooner. If a channel stalls twice in two minutes, it waits a little longer, so it doesn't keep stopping.\n- Live TV has a sleep timer (ZZZ). It stays on when you change channels, warns you a minute before, and then stops the stream.\n- START OVER in the live player plays the programme on now from its beginning, on channels with catch-up. LIVE takes you back.\n- A recording you set moves with its programme when the TV guide moves it by up to three hours. You get a quiet notification with the old and new time. If it isn't clear which programme it is, the recording stays where it was. This works for recordings you set from this version on.\n- The same film or episode in two of your sources continues where you stopped in either one, and Continue Watching shows it once.\n- With PerchTV 0.1.51: press OK on the TV remote during a live channel to see what's on now and next.\n- Checking your channels no longer closes the app when the list has a channel with an rtsp link, and channels that need headers from their link are no longer marked unknown.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.25"
+  "versionCode": 96,
+  "versionName": "0.6.26",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.26/MobileIPTV-v0.6.26.apk",
+  "apkSha256": "c92eea5f0b5f86299abcd8f41e3de5cfc35579a1c71dd8ad83ebdea6cdf6b059",
+  "changelog": "A search now finds every match in all your sources, not just the first 60 from each.\n\nWHAT CHANGED\n\n- Up to 100 names from each source that start with your search show at once. The full list replaces them as soon as it is ready.\n- The best match stays at the top when the full list arrives, unless you have already scrolled.\n- Channels that say \"No Event\" in their name come last.\n- Come back from a channel and your search is where you left it.\n- If the rest of a search can't be loaded, the end of the list says so, with Retry.\n- Picking a channel for multi-view searches the same way.\n- With your own Roost server, a search in Movies or Series also asks Roost for titles your phone does not have yet. They come below the results, with a short message and Show. This needs Roost build 482 or later. Refresh your catalog once after this update to turn it on.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.26"
 }
