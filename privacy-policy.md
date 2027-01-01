@@ -4,7 +4,7 @@ title: MobileIPTV privacy policy
 
 # MobileIPTV privacy policy
 
-Effective 25 December 2026. Applies to MobileIPTV and Perch for Android, from Google Play or from the MobileIPTV-releases page, and to the PerchTV receiver they pair with.
+Effective 31 December 2026. Applies to MobileIPTV and Perch for Android, from Google Play or from the MobileIPTV-releases page, and to the PerchTV receiver they pair with.
 
 MobileIPTV is a player. It includes no channels, playlists or other content, and it has no accounts, advertising or analytics. Most of what it knows stays on your phone.
 
@@ -21,6 +21,7 @@ We never receive any of this unless you choose to send it, as described below.
 | What | Where it goes | When |
 | --- | --- | --- |
 | Source address, username and password | The server of the provider you added | Every time the app asks it for something, such as the catalog, the guide, a title's details or a stream |
+| The words you search for on Movies or Series, with your username and password for it | The Roost server you added, if you added one that can be searched | A moment after you stop typing a search |
 | A film's or series' TMDB number, as your provider gives it, and the language to answer in, such as en-US; and your own TMDB key, if you added one | The Movie Database (TMDB), to fetch artwork and descriptions | When you open a title's details |
 | A series' name | TVmaze, to fetch the same | When you open a series and TMDB gave nothing for it |
 | The number of the season you are looking at | TMDB, to fetch its episodes' names, descriptions and pictures | When you open a series, or choose another of its seasons |
