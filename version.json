@@ -1,8 +1,8 @@
 {
-  "versionCode": 99,
-  "versionName": "0.6.29",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.29/MobileIPTV-v0.6.29.apk",
-  "apkSha256": "d70a818de4b1aa464939057bb4891bd7789297cf967a6f49c439bf6034e6cf3b",
-  "changelog": "Movies and Series can be sorted, show what is new, and let you mark what you have watched.\n\nWHAT CHANGED\n\n- Sort: a button at the top of Movies and of Series. As each source is set, provider order, A to Z, or newest first. Each screen remembers its own. Refresh is on Home, in Settings, and back on these two screens when their list is empty.\n- Recently added: a row with up to 20 films or shows that came to your phone in the last 30 days. It starts to fill at the next refresh that brings something new.\n- Mark as watched: press and hold a film or an episode, or use the line above a season. The same way back, and it takes a title out of Continue watching.\n- A show's main button goes on where you were: \"Resume S2 E5\" or \"Play S2 E6\".\n- Find: a long row of categories now ends with a button that opens the Categories screen.\n\nWITH YOUR OWN ROOST SERVER\n\n- Smart Series groups come first, as Smart Movies do, once your Roost has them.\n- A film's or show's page says which Smart group it is in, and search results out of a Smart group say \"Smart\".\n- Nothing of this section applies to your other providers.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.29"
+  "versionCode": 100,
+  "versionName": "0.6.30",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.30/MobileIPTV-v0.6.30.apk",
+  "apkSha256": "2314aacb2685fbb29f205dcd9ddac4544a6f56a3f79eb061af4ec8d1654fe922",
+  "changelog": "Categories stay where they are while you tick them, and Recordings uses the same clock as the schedule.\n\nWHAT CHANGED\n\n- Categories: hiding or starring a category no longer moves it. The list is sorted again the next time you open it.\n- Categories: with more than one provider, you can pick one. Select all and Unselect all then change that provider only.\n- Categories: each one says how many channels, films or shows it holds.\n- Categories and Content languages: a colored bar shows which provider a row comes from, with its name when you have more than one.\n- Recordings: times follow the setting \"12-hour clock\" (Settings, EPG), as the schedule does. It is off at first, so times are on a 24-hour clock until you turn it on.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.30"
 }
