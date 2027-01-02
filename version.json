@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "0.6.28",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.28/MobileIPTV-v0.6.28.apk",
-  "apkSha256": "84f08763d3b283e3d8faafbefd8b8821bb8f49af09b714b1c9e6da6f7a56adca",
-  "changelog": "With your own Roost server, the Smart buttons above Live and Movies now have short names, so more of them fit.\n\nWHAT CHANGED\n\n- Smart Channels is now SC, and Smart Movies: Comedy is now SM: Comedy. The Categories screen and screen readers still use the full names.\n- Nothing changes for your other providers.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.28"
+  "versionCode": 99,
+  "versionName": "0.6.29",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.29/MobileIPTV-v0.6.29.apk",
+  "apkSha256": "d70a818de4b1aa464939057bb4891bd7789297cf967a6f49c439bf6034e6cf3b",
+  "changelog": "Movies and Series can be sorted, show what is new, and let you mark what you have watched.\n\nWHAT CHANGED\n\n- Sort: a button at the top of Movies and of Series. As each source is set, provider order, A to Z, or newest first. Each screen remembers its own. Refresh is on Home, in Settings, and back on these two screens when their list is empty.\n- Recently added: a row with up to 20 films or shows that came to your phone in the last 30 days. It starts to fill at the next refresh that brings something new.\n- Mark as watched: press and hold a film or an episode, or use the line above a season. The same way back, and it takes a title out of Continue watching.\n- A show's main button goes on where you were: \"Resume S2 E5\" or \"Play S2 E6\".\n- Find: a long row of categories now ends with a button that opens the Categories screen.\n\nWITH YOUR OWN ROOST SERVER\n\n- Smart Series groups come first, as Smart Movies do, once your Roost has them.\n- A film's or show's page says which Smart group it is in, and search results out of a Smart group say \"Smart\".\n- Nothing of this section applies to your other providers.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.29"
 }
