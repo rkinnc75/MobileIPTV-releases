@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "0.6.27",
-  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.27/MobileIPTV-v0.6.27.apk",
-  "apkSha256": "6577f25be0a6d1a836cfb65d072a0c03d3eb23f079df03eaf1eb741aa7070ba6",
-  "changelog": "Your categories are now one tap away, in a row above Live, Movies and Series.\n\nWHAT CHANGED\n\n- A row of buttons above each list: All first, then your categories. Tap one to see only that category. It opens at its first title.\n- Starred categories come first. Hidden ones are not in the row.\n- In More, Categories: tap a name to open it. The box shows or hides it, and the star puts it near the top.\n- With your own Roost server, its Smart Channels and Smart Movies come before everything else. Other providers keep their order.\n- A Smart movie that was paused for most of a day opens again at the place you left.\n- With a category open, turning its source off no longer shows a category of another source.\n- Leaving Categories right after Select all no longer stops it halfway.",
-  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.27"
+  "versionCode": 98,
+  "versionName": "0.6.28",
+  "apkUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/download/v0.6.28/MobileIPTV-v0.6.28.apk",
+  "apkSha256": "84f08763d3b283e3d8faafbefd8b8821bb8f49af09b714b1c9e6da6f7a56adca",
+  "changelog": "With your own Roost server, the Smart buttons above Live and Movies now have short names, so more of them fit.\n\nWHAT CHANGED\n\n- Smart Channels is now SC, and Smart Movies: Comedy is now SM: Comedy. The Categories screen and screen readers still use the full names.\n- Nothing changes for your other providers.",
+  "releasePageUrl": "https://github.com/rkinnc75/MobileIPTV-releases/releases/tag/v0.6.28"
 }
